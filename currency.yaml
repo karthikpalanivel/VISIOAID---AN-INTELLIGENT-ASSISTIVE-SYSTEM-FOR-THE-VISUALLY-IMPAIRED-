@@ -1,0 +1,6 @@
+train: C:/Users/karth/OneDrive/Documents/Desktop/BlindVisionHelper/currency_dataset/train/images
+val: C:/Users/karth/OneDrive/Documents/Desktop/BlindVisionHelper/currency_dataset/val/images
+test: C:/Users/karth/OneDrive/Documents/Desktop/BlindVisionHelper/currency_dataset/test/images
+
+nc: 7
+names: ['10_rupee', '20_rupee', '50_rupee', '100_rupee', '200_rupee', '500_rupee', '2000_rupee']
